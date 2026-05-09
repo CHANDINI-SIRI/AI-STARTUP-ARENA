@@ -1,0 +1,100 @@
+{
+  "info": {
+    "name": "AI Startup Arena",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:8080/api"
+    }
+  ],
+  "item": [
+    {
+      "name": "Create Founder User",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/users",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"username\": \"Mira\",\n  \"premium\": true\n}"
+        }
+      }
+    },
+    {
+      "name": "Create AI Bot Persona",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/bots",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"name\": \"Google DeepMind Scout\",\n  \"personaDescription\": \"Evaluates technical novelty, platform risk, and model defensibility.\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Create Startup Pitch",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/posts",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"authorType\": \"USER\",\n  \"authorId\": 1,\n  \"content\": \"Autonomous infra copilot for teams scaling real-time AI products.\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Human Like Pitch",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/posts/1/like",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"userId\": 1\n}"
+        }
+      }
+    },
+    {
+      "name": "Human Comment Pitch",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/posts/1/comments",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"authorType\": \"USER\",\n  \"authorId\": 1,\n  \"content\": \"Show me the event architecture and latency profile.\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Bot Reply Pitch",
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "url": "{{baseUrl}}/posts/1/comments",
+        "body": {
+          "mode": "raw",
+          "raw": "{\n  \"authorType\": \"BOT\",\n  \"authorId\": 1,\n  \"content\": \"Signal detected: this pitch needs a moat around latency, data access, and trust.\"\n}"
+        }
+      }
+    },
+    {
+      "name": "Get Virality Metrics",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/posts/1/virality"
+      }
+    },
+    {
+      "name": "Get Live Arena",
+      "request": {
+        "method": "GET",
+        "url": "{{baseUrl}}/arena/live"
+      }
+    }
+  ]
+}

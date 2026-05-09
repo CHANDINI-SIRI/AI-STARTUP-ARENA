@@ -1,0 +1,484 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] --------------------< com.grid07:ai-startup-arena >---------------------
+[INFO] Building ai-startup-arena 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.5.6:run (default-cli) > test-compile @ ai-startup-arena >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ ai-startup-arena ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.0:compile (default-compile) @ ai-startup-arena ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ ai-startup-arena ---
+[INFO] skip non existing resourceDirectory C:\Users\ASUS\OneDrive\Desktop\full stack\ai-startup-arena\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.0:testCompile (default-testCompile) @ ai-startup-arena ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] <<< spring-boot:3.5.6:run (default-cli) < test-compile @ ai-startup-arena <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.5.6:run (default-cli) @ ai-startup-arena ---
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-buildpack-platform/3.5.6/spring-boot-buildpack-platform-3.5.6.pom
+Progress (1): 969 BProgress (1): 2.7 kBProgress (1): 3.2 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-buildpack-platform/3.5.6/spring-boot-buildpack-platform-3.5.6.pom (3.2 kB at 2.5 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.5/httpclient5-5.5.pom
+Progress (1): 868 BProgress (1): 3.2 kBProgress (1): 4.6 kBProgress (1): 6.1 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.5/httpclient5-5.5.pom (6.1 kB at 132 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5-parent/5.5/httpclient5-parent-5.5.pom
+Progress (1): 837 BProgress (1): 1.9 kBProgress (1): 3.5 kBProgress (1): 8.1 kBProgress (1): 9.5 kBProgress (1): 13 kB Progress (1): 17 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5-parent/5.5/httpclient5-parent-5.5.pom (17 kB at 379 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.3.4/httpcore5-5.3.4.pom
+Progress (1): 883 BProgress (1): 2.0 kBProgress (1): 3.9 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.3.4/httpcore5-5.3.4.pom (3.9 kB at 61 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-parent/5.3.4/httpcore5-parent-5.3.4.pom
+Progress (1): 846 BProgress (1): 1.9 kBProgress (1): 3.6 kBProgress (1): 6.8 kBProgress (1): 8.5 kBProgress (1): 11 kB Progress (1): 14 kB                   Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-parent/5.3.4/httpcore5-parent-5.3.4.pom (14 kB at 317 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.3.4/httpcore5-h2-5.3.4.pom
+Progress (1): 890 BProgress (1): 2.1 kBProgress (1): 3.6 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.3.4/httpcore5-h2-5.3.4.pom (3.6 kB at 79 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-loader-tools/3.5.6/spring-boot-loader-tools-3.5.6.pom
+Progress (1): 1.0 kBProgress (1): 2.2 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-loader-tools/3.5.6/spring-boot-loader-tools-3.5.6.pom (2.2 kB at 48 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.14.11/micrometer-observation-1.14.11.pom
+Progress (1): 1.1 kBProgress (1): 2.9 kBProgress (1): 3.8 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.14.11/micrometer-observation-1.14.11.pom (3.8 kB at 73 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.14.11/micrometer-commons-1.14.11.pom
+Progress (1): 1.1 kBProgress (1): 2.6 kBProgress (1): 3.4 kB                    Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.14.11/micrometer-commons-1.14.11.pom (3.4 kB at 49 kB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-buildpack-platform/3.5.6/spring-boot-buildpack-platform-3.5.6.jar
+Progress (1): 0.9/319 kBProgress (1): 2.3/319 kBProgress (1): 3.6/319 kBProgress (1): 5.0/319 kBProgress (1): 6.4/319 kBProgress (1): 7.7/319 kBProgress (1): 9.1/319 kBProgress (1): 10/319 kB Progress (1): 12/319 kBProgress (1): 13/319 kBProgress (1): 15/319 kBProgress (1): 16/319 kBProgress (1): 20/319 kBProgress (1): 24/319 kBProgress (1): 25/319 kBProgress (1): 29/319 kBProgress (1): 33/319 kBProgress (1): 37/319 kBProgress (1): 41/319 kBProgress (1): 46/319 kBProgress (1): 50/319 kBProgress (1): 54/319 kBProgress (1): 58/319 kBProgress (1): 63/319 kBProgress (1): 67/319 kBProgress (1): 71/319 kBProgress (1): 75/319 kBProgress (1): 80/319 kBProgress (1): 84/319 kBProgress (1): 88/319 kBProgress (1): 92/319 kBProgress (1): 96/319 kBProgress (1): 101/319 kBProgress (1): 105/319 kBProgress (1): 109/319 kBProgress (1): 113/319 kBProgress (1): 118/319 kBProgress (1): 122/319 kBProgress (1): 123/319 kBProgress (1): 127/319 kBProgress (1): 131/319 kBProgress (1): 136/319 kBProgress (1): 140/319 kBProgress (1): 144/319 kBProgress (1): 148/319 kBProgress (1): 152/319 kBProgress (1): 157/319 kBProgress (1): 161/319 kBProgress (1): 165/319 kBProgress (1): 169/319 kBProgress (1): 174/319 kBProgress (1): 178/319 kBProgress (1): 194/319 kBProgress (1): 211/319 kBProgress (1): 227/319 kBProgress (1): 243/319 kBProgress (1): 254/319 kBProgress (1): 270/319 kBProgress (1): 287/319 kBProgress (1): 303/319 kBProgress (1): 319 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-buildpack-platform/3.5.6/spring-boot-buildpack-platform-3.5.6.jar (319 kB at 1.9 MB/s)
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.5/httpclient5-5.5.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.3.4/httpcore5-5.3.4.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.3.4/httpcore5-h2-5.3.4.jar
+Downloading from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-loader-tools/3.5.6/spring-boot-loader-tools-3.5.6.jar
+Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.14.11/micrometer-observation-1.14.11.jar
+Progress (1): 7.7/955 kBProgress (1): 16/955 kB Progress (1): 25/955 kBProgress (1): 41/955 kBProgress (1): 57/955 kBProgress (1): 74/955 kBProgress (1): 90/955 kBProgress (1): 106/955 kBProgress (1): 123/955 kBProgress (1): 131/955 kBProgress (1): 147/955 kBProgress (1): 164/955 kBProgress (1): 180/955 kBProgress (1): 197/955 kBProgress (1): 213/955 kBProgress (1): 229/955 kBProgress (1): 246/955 kBProgress (1): 262/955 kBProgress (1): 279/955 kBProgress (1): 295/955 kBProgress (1): 311/955 kBProgress (1): 328/955 kBProgress (1): 344/955 kBProgress (1): 360/955 kBProgress (1): 377/955 kBProgress (1): 393/955 kBProgress (1): 410/955 kBProgress (1): 426/955 kBProgress (1): 442/955 kBProgress (1): 459/955 kBProgress (1): 475/955 kBProgress (1): 492/955 kBProgress (1): 508/955 kBProgress (1): 524/955 kBProgress (1): 541/955 kBProgress (1): 557/955 kBProgress (1): 573/955 kBProgress (1): 590/955 kBProgress (1): 606/955 kBProgress (1): 623/955 kBProgress (1): 639/955 kBProgress (1): 655/955 kBProgress (1): 672/955 kBProgress (1): 688/955 kBProgress (1): 705/955 kBProgress (1): 721/955 kBProgress (1): 737/955 kBProgress (1): 754/955 kBProgress (1): 770/955 kBProgress (1): 786/955 kBProgress (1): 803/955 kBProgress (1): 819/955 kBProgress (2): 819/955 kB | 1.4/75 kBProgress (2): 819/955 kB | 2.7/75 kBProgress (2): 819/955 kB | 4.1/75 kBProgress (2): 819/955 kB | 5.5/75 kBProgress (2): 819/955 kB | 6.8/75 kBProgress (2): 819/955 kB | 8.2/75 kBProgress (2): 819/955 kB | 9.6/75 kBProgress (2): 819/955 kB | 11/75 kB Progress (2): 819/955 kB | 12/75 kBProgress (2): 819/955 kB | 14/75 kBProgress (2): 819/955 kB | 15/75 kBProgress (2): 819/955 kB | 16/75 kBProgress (2): 819/955 kB | 18/75 kBProgress (2): 819/955 kB | 19/75 kBProgress (2): 819/955 kB | 20/75 kBProgress (2): 819/955 kB | 22/75 kBProgress (2): 819/955 kB | 23/75 kBProgress (2): 819/955 kB | 25/75 kBProgress (2): 819/955 kB | 26/75 kBProgress (2): 819/955 kB | 27/75 kBProgress (2): 819/955 kB | 29/75 kBProgress (2): 819/955 kB | 30/75 kBProgress (2): 819/955 kB | 31/75 kBProgress (2): 819/955 kB | 33/75 kBProgress (2): 819/955 kB | 34/75 kBProgress (2): 819/955 kB | 36/75 kBProgress (2): 819/955 kB | 37/75 kBProgress (2): 819/955 kB | 38/75 kBProgress (2): 819/955 kB | 40/75 kBProgress (2): 819/955 kB | 41/75 kBProgress (2): 819/955 kB | 42/75 kBProgress (2): 819/955 kB | 44/75 kBProgress (2): 819/955 kB | 45/75 kBProgress (2): 819/955 kB | 47/75 kBProgress (2): 819/955 kB | 48/75 kBProgress (2): 819/955 kB | 49/75 kBProgress (2): 819/955 kB | 51/75 kBProgress (2): 819/955 kB | 52/75 kBProgress (2): 819/955 kB | 53/75 kBProgress (2): 819/955 kB | 55/75 kBProgress (2): 819/955 kB | 57/75 kBProgress (2): 819/955 kB | 62/75 kBProgress (2): 836/955 kB | 62/75 kBProgress (2): 852/955 kB | 62/75 kBProgress (2): 868/955 kB | 62/75 kBProgress (2): 885/955 kB | 62/75 kBProgress (2): 901/955 kB | 62/75 kBProgress (2): 918/955 kB | 62/75 kBProgress (2): 934/955 kB | 62/75 kBProgress (2): 950/955 kB | 62/75 kBProgress (2): 955 kB | 62/75 kB    Progress (3): 955 kB | 62/75 kB | 0.9/242 kBProgress (3): 955 kB | 62/75 kB | 2.3/242 kBProgress (3): 955 kB | 62/75 kB | 3.6/242 kBProgress (3): 955 kB | 62/75 kB | 5.0/242 kBProgress (3): 955 kB | 62/75 kB | 6.4/242 kBProgress (3): 955 kB | 62/75 kB | 7.7/242 kBProgress (3): 955 kB | 62/75 kB | 8.2/242 kBProgress (3): 955 kB | 62/75 kB | 9.6/242 kBProgress (3): 955 kB | 62/75 kB | 11/242 kB Progress (3): 955 kB | 62/75 kB | 12/242 kBProgress (3): 955 kB | 62/75 kB | 14/242 kBProgress (3): 955 kB | 62/75 kB | 15/242 kBProgress (3): 955 kB | 62/75 kB | 16/242 kBProgress (3): 955 kB | 62/75 kB | 18/242 kBProgress (3): 955 kB | 62/75 kB | 19/242 kBProgress (3): 955 kB | 62/75 kB | 20/242 kBProgress (3): 955 kB | 62/75 kB | 22/242 kBProgress (3): 955 kB | 62/75 kB | 23/242 kBProgress (3): 955 kB | 62/75 kB | 25/242 kBProgress (3): 955 kB | 62/75 kB | 26/242 kBProgress (3): 955 kB | 62/75 kB | 27/242 kBProgress (3): 955 kB | 62/75 kB | 29/242 kBProgress (3): 955 kB | 62/75 kB | 30/242 kBProgress (3): 955 kB | 62/75 kB | 31/242 kBProgress (3): 955 kB | 62/75 kB | 33/242 kBProgress (3): 955 kB | 62/75 kB | 34/242 kBProgress (3): 955 kB | 62/75 kB | 36/242 kBProgress (4): 955 kB | 62/75 kB | 36/242 kB | 0.9/909 kBProgress (4): 955 kB | 62/75 kB | 37/242 kB | 0.9/909 kBProgress (4): 955 kB | 62/75 kB | 37/242 kB | 2.3/909 kBProgress (4): 955 kB | 62/75 kB | 38/242 kB | 2.3/909 kBProgress (4): 955 kB | 62/75 kB | 40/242 kB | 2.3/909 kBProgress (4): 955 kB | 62/75 kB | 40/242 kB | 3.6/909 kBProgress (4): 955 kB | 62/75 kB | 41/242 kB | 3.6/909 kBProgress (4): 955 kB | 62/75 kB | 41/242 kB | 5.0/909 kBProgress (4): 955 kB | 62/75 kB | 41/242 kB | 6.4/909 kBProgress (4): 955 kB | 62/75 kB | 42/242 kB | 6.4/909 kBProgress (4): 955 kB | 62/75 kB | 42/242 kB | 7.7/909 kBProgress (4): 955 kB | 62/75 kB | 42/242 kB | 9.1/909 kBProgress (4): 955 kB | 62/75 kB | 42/242 kB | 10/909 kB Progress (4): 955 kB | 62/75 kB | 42/242 kB | 12/909 kBProgress (4): 955 kB | 62/75 kB | 42/242 kB | 12/909 kBProgress (4): 955 kB | 62/75 kB | 42/242 kB | 14/909 kBProgress (4): 955 kB | 62/75 kB | 42/242 kB | 15/909 kBProgress (4): 955 kB | 62/75 kB | 44/242 kB | 15/909 kBProgress (4): 955 kB | 62/75 kB | 45/242 kB | 15/909 kBProgress (4): 955 kB | 62/75 kB | 45/242 kB | 16/909 kBProgress (4): 955 kB | 62/75 kB | 45/242 kB | 18/909 kBProgress (4): 955 kB | 62/75 kB | 46/242 kB | 18/909 kBProgress (4): 955 kB | 62/75 kB | 46/242 kB | 19/909 kBProgress (4): 955 kB | 62/75 kB | 46/242 kB | 21/909 kBProgress (4): 955 kB | 62/75 kB | 46/242 kB | 22/909 kBProgress (4): 955 kB | 62/75 kB | 48/242 kB | 22/909 kBProgress (4): 955 kB | 62/75 kB | 48/242 kB | 23/909 kBProgress (4): 955 kB | 62/75 kB | 48/242 kB | 25/909 kBProgress (4): 955 kB | 62/75 kB | 49/242 kB | 25/909 kBProgress (4): 955 kB | 62/75 kB | 49/242 kB | 26/909 kBProgress (4): 955 kB | 62/75 kB | 51/242 kB | 26/909 kBProgress (4): 955 kB | 62/75 kB | 51/242 kB | 27/909 kB                                                       Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/client5/httpclient5/5.5/httpclient5-5.5.jar (955 kB at 3.5 MB/s)
+Progress (3): 62/75 kB | 52/242 kB | 27/909 kB                                              Downloading from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.14.11/micrometer-commons-1.14.11.jar
+Progress (3): 62/75 kB | 52/242 kB | 29/909 kBProgress (3): 62/75 kB | 53/242 kB | 29/909 kBProgress (3): 62/75 kB | 53/242 kB | 30/909 kBProgress (3): 62/75 kB | 55/242 kB | 30/909 kBProgress (3): 62/75 kB | 55/242 kB | 31/909 kBProgress (3): 62/75 kB | 55/242 kB | 33/909 kBProgress (3): 62/75 kB | 59/242 kB | 33/909 kBProgress (3): 62/75 kB | 63/242 kB | 33/909 kBProgress (3): 62/75 kB | 63/242 kB | 34/909 kBProgress (4): 62/75 kB | 63/242 kB | 34/909 kB | 0.9/464 kBProgress (4): 62/75 kB | 63/242 kB | 34/909 kB | 2.3/464 kBProgress (4): 62/75 kB | 63/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 66/75 kB | 63/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 63/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 67/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 72/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 76/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 80/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 84/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 89/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 90/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 94/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 99/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 103/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 107/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 111/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 115/242 kB | 34/909 kB | 3.6/464 kBProgress (4): 70/75 kB | 115/242 kB | 34/909 kB | 4.1/464 kBProgress (4): 70/75 kB | 115/242 kB | 34/909 kB | 5.5/464 kBProgress (4): 70/75 kB | 115/242 kB | 34/909 kB | 6.8/464 kBProgress (4): 70/75 kB | 115/242 kB | 34/909 kB | 8.2/464 kBProgress (4): 70/75 kB | 115/242 kB | 34/909 kB | 9.6/464 kBProgress (4): 70/75 kB | 115/242 kB | 34/909 kB | 11/464 kB Progress (4): 70/75 kB | 115/242 kB | 34/909 kB | 12/464 kBProgress (4): 70/75 kB | 115/242 kB | 36/909 kB | 12/464 kBProgress (4): 70/75 kB | 120/242 kB | 36/909 kB | 12/464 kBProgress (4): 70/75 kB | 120/242 kB | 36/909 kB | 14/464 kBProgress (4): 70/75 kB | 120/242 kB | 37/909 kB | 14/464 kBProgress (4): 70/75 kB | 120/242 kB | 37/909 kB | 15/464 kBProgress (4): 70/75 kB | 124/242 kB | 37/909 kB | 15/464 kBProgress (4): 70/75 kB | 124/242 kB | 38/909 kB | 15/464 kBProgress (4): 70/75 kB | 124/242 kB | 38/909 kB | 16/464 kBProgress (4): 70/75 kB | 124/242 kB | 40/909 kB | 16/464 kBProgress (4): 70/75 kB | 124/242 kB | 40/909 kB | 18/464 kBProgress (4): 70/75 kB | 124/242 kB | 41/909 kB | 18/464 kBProgress (4): 70/75 kB | 124/242 kB | 42/909 kB | 18/464 kBProgress (4): 70/75 kB | 124/242 kB | 44/909 kB | 18/464 kBProgress (4): 70/75 kB | 124/242 kB | 44/909 kB | 19/464 kBProgress (4): 70/75 kB | 124/242 kB | 45/909 kB | 19/464 kBProgress (4): 70/75 kB | 128/242 kB | 45/909 kB | 19/464 kBProgress (4): 70/75 kB | 128/242 kB | 45/909 kB | 21/464 kBProgress (4): 70/75 kB | 128/242 kB | 47/909 kB | 21/464 kBProgress (4): 70/75 kB | 128/242 kB | 47/909 kB | 22/464 kBProgress (4): 70/75 kB | 128/242 kB | 47/909 kB | 23/464 kBProgress (4): 70/75 kB | 128/242 kB | 47/909 kB | 25/464 kBProgress (4): 70/75 kB | 132/242 kB | 47/909 kB | 25/464 kBProgress (4): 70/75 kB | 132/242 kB | 48/909 kB | 25/464 kBProgress (4): 70/75 kB | 132/242 kB | 48/909 kB | 26/464 kBProgress (4): 70/75 kB | 132/242 kB | 49/909 kB | 26/464 kBProgress (4): 70/75 kB | 132/242 kB | 49/909 kB | 27/464 kBProgress (4): 70/75 kB | 132/242 kB | 51/909 kB | 27/464 kBProgress (4): 70/75 kB | 132/242 kB | 52/909 kB | 27/464 kBProgress (4): 70/75 kB | 132/242 kB | 52/909 kB | 29/464 kBProgress (4): 70/75 kB | 132/242 kB | 52/909 kB | 30/464 kBProgress (4): 70/75 kB | 132/242 kB | 53/909 kB | 30/464 kBProgress (4): 70/75 kB | 132/242 kB | 53/909 kB | 31/464 kBProgress (4): 70/75 kB | 132/242 kB | 55/909 kB | 31/464 kBProgress (4): 70/75 kB | 132/242 kB | 55/909 kB | 33/464 kBProgress (4): 70/75 kB | 132/242 kB | 55/909 kB | 34/464 kBProgress (4): 70/75 kB | 132/242 kB | 55/909 kB | 36/464 kBProgress (4): 70/75 kB | 132/242 kB | 55/909 kB | 37/464 kBProgress (4): 70/75 kB | 137/242 kB | 55/909 kB | 37/464 kBProgress (4): 70/75 kB | 137/242 kB | 55/909 kB | 38/464 kBProgress (4): 70/75 kB | 137/242 kB | 55/909 kB | 40/464 kBProgress (4): 70/75 kB | 137/242 kB | 55/909 kB | 41/464 kBProgress (4): 70/75 kB | 141/242 kB | 55/909 kB | 41/464 kBProgress (4): 70/75 kB | 141/242 kB | 55/909 kB | 42/464 kBProgress (4): 70/75 kB | 141/242 kB | 55/909 kB | 44/464 kBProgress (4): 70/75 kB | 145/242 kB | 55/909 kB | 44/464 kBProgress (4): 70/75 kB | 145/242 kB | 55/909 kB | 45/464 kBProgress (4): 70/75 kB | 145/242 kB | 55/909 kB | 47/464 kBProgress (4): 70/75 kB | 145/242 kB | 55/909 kB | 48/464 kBProgress (4): 70/75 kB | 145/242 kB | 55/909 kB | 49/464 kBProgress (4): 70/75 kB | 145/242 kB | 55/909 kB | 51/464 kBProgress (4): 70/75 kB | 145/242 kB | 55/909 kB | 52/464 kBProgress (4): 70/75 kB | 145/242 kB | 55/909 kB | 53/464 kBProgress (4): 70/75 kB | 145/242 kB | 55/909 kB | 55/464 kBProgress (4): 70/75 kB | 149/242 kB | 55/909 kB | 55/464 kBProgress (4): 70/75 kB | 149/242 kB | 55/909 kB | 59/464 kBProgress (4): 70/75 kB | 154/242 kB | 55/909 kB | 59/464 kBProgress (4): 70/75 kB | 154/242 kB | 55/909 kB | 63/464 kBProgress (4): 70/75 kB | 154/242 kB | 55/909 kB | 67/464 kBProgress (4): 70/75 kB | 156/242 kB | 55/909 kB | 67/464 kBProgress (4): 70/75 kB | 160/242 kB | 55/909 kB | 67/464 kBProgress (4): 70/75 kB | 164/242 kB | 55/909 kB | 67/464 kBProgress (4): 70/75 kB | 168/242 kB | 55/909 kB | 67/464 kBProgress (4): 70/75 kB | 173/242 kB | 55/909 kB | 67/464 kBProgress (5): 70/75 kB | 173/242 kB | 55/909 kB | 67/464 kB | 7.7/48 kBProgress (5): 70/75 kB | 173/242 kB | 55/909 kB | 67/464 kB | 12/48 kB Progress (5): 70/75 kB | 173/242 kB | 55/909 kB | 67/464 kB | 29/48 kBProgress (5): 70/75 kB | 173/242 kB | 55/909 kB | 67/464 kB | 45/48 kBProgress (5): 70/75 kB | 173/242 kB | 55/909 kB | 67/464 kB | 48 kB   Progress (5): 74/75 kB | 173/242 kB | 55/909 kB | 67/464 kB | 48 kBProgress (5): 75 kB | 173/242 kB | 55/909 kB | 67/464 kB | 48 kB                                                                   Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-observation/1.14.11/micrometer-observation-1.14.11.jar (75 kB at 215 kB/s)
+Downloaded from central: https://repo.maven.apache.org/maven2/io/micrometer/micrometer-commons/1.14.11/micrometer-commons-1.14.11.jar (48 kB at 137 kB/s)
+Progress (3): 173/242 kB | 59/909 kB | 67/464 kBProgress (3): 177/242 kB | 59/909 kB | 67/464 kBProgress (3): 177/242 kB | 63/909 kB | 67/464 kBProgress (3): 181/242 kB | 63/909 kB | 67/464 kBProgress (3): 181/242 kB | 67/909 kB | 67/464 kBProgress (3): 185/242 kB | 67/909 kB | 67/464 kBProgress (3): 185/242 kB | 72/909 kB | 67/464 kBProgress (3): 185/242 kB | 76/909 kB | 67/464 kBProgress (3): 185/242 kB | 80/909 kB | 67/464 kBProgress (3): 185/242 kB | 80/909 kB | 72/464 kBProgress (3): 189/242 kB | 80/909 kB | 72/464 kBProgress (3): 189/242 kB | 84/909 kB | 72/464 kBProgress (3): 189/242 kB | 89/909 kB | 72/464 kBProgress (3): 189/242 kB | 93/909 kB | 72/464 kBProgress (3): 189/242 kB | 97/909 kB | 72/464 kBProgress (3): 189/242 kB | 101/909 kB | 72/464 kBProgress (3): 189/242 kB | 105/909 kB | 72/464 kBProgress (3): 194/242 kB | 105/909 kB | 72/464 kBProgress (3): 194/242 kB | 110/909 kB | 72/464 kBProgress (3): 194/242 kB | 114/909 kB | 72/464 kBProgress (3): 198/242 kB | 114/909 kB | 72/464 kBProgress (3): 198/242 kB | 114/909 kB | 76/464 kBProgress (3): 198/242 kB | 114/909 kB | 80/464 kBProgress (3): 198/242 kB | 114/909 kB | 84/464 kBProgress (3): 198/242 kB | 118/909 kB | 84/464 kBProgress (3): 198/242 kB | 118/909 kB | 89/464 kBProgress (3): 198/242 kB | 122/909 kB | 89/464 kBProgress (3): 202/242 kB | 122/909 kB | 89/464 kBProgress (3): 202/242 kB | 122/909 kB | 93/464 kBProgress (3): 206/242 kB | 122/909 kB | 93/464 kBProgress (3): 206/242 kB | 122/909 kB | 97/464 kBProgress (3): 211/242 kB | 122/909 kB | 97/464 kBProgress (3): 211/242 kB | 122/909 kB | 98/464 kBProgress (3): 211/242 kB | 122/909 kB | 102/464 kBProgress (3): 215/242 kB | 122/909 kB | 102/464 kBProgress (3): 215/242 kB | 122/909 kB | 106/464 kBProgress (3): 219/242 kB | 122/909 kB | 106/464 kBProgress (3): 219/242 kB | 122/909 kB | 111/464 kBProgress (3): 219/242 kB | 122/909 kB | 115/464 kBProgress (3): 219/242 kB | 122/909 kB | 119/464 kBProgress (3): 219/242 kB | 122/909 kB | 123/464 kBProgress (3): 219/242 kB | 122/909 kB | 128/464 kBProgress (3): 235/242 kB | 122/909 kB | 128/464 kBProgress (3): 242 kB | 122/909 kB | 128/464 kB    Progress (3): 242 kB | 122/909 kB | 132/464 kBProgress (3): 242 kB | 127/909 kB | 132/464 kBProgress (3): 242 kB | 131/909 kB | 132/464 kBProgress (3): 242 kB | 135/909 kB | 132/464 kBProgress (3): 242 kB | 139/909 kB | 132/464 kBProgress (3): 242 kB | 143/909 kB | 132/464 kBProgress (3): 242 kB | 148/909 kB | 132/464 kBProgress (3): 242 kB | 152/909 kB | 132/464 kBProgress (3): 242 kB | 156/909 kB | 132/464 kBProgress (3): 242 kB | 160/909 kB | 132/464 kBProgress (3): 242 kB | 165/909 kB | 132/464 kBProgress (3): 242 kB | 169/909 kB | 132/464 kBProgress (3): 242 kB | 173/909 kB | 132/464 kBProgress (3): 242 kB | 173/909 kB | 136/464 kBProgress (3): 242 kB | 177/909 kB | 136/464 kBProgress (3): 242 kB | 177/909 kB | 140/464 kBProgress (3): 242 kB | 181/909 kB | 140/464 kBProgress (3): 242 kB | 186/909 kB | 140/464 kB                                              Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5-h2/5.3.4/httpcore5-h2-5.3.4.jar (242 kB at 573 kB/s)
+Progress (2): 186/909 kB | 145/464 kBProgress (2): 186/909 kB | 149/464 kBProgress (2): 186/909 kB | 153/464 kBProgress (2): 186/909 kB | 157/464 kBProgress (2): 186/909 kB | 161/464 kBProgress (2): 186/909 kB | 166/464 kBProgress (2): 186/909 kB | 170/464 kBProgress (2): 186/909 kB | 174/464 kBProgress (2): 186/909 kB | 178/464 kBProgress (2): 186/909 kB | 183/464 kBProgress (2): 186/909 kB | 187/464 kBProgress (2): 186/909 kB | 191/464 kBProgress (2): 186/909 kB | 195/464 kBProgress (2): 186/909 kB | 199/464 kBProgress (2): 190/909 kB | 199/464 kBProgress (2): 190/909 kB | 204/464 kBProgress (2): 194/909 kB | 204/464 kBProgress (2): 194/909 kB | 208/464 kBProgress (2): 198/909 kB | 208/464 kBProgress (2): 198/909 kB | 212/464 kBProgress (2): 198/909 kB | 216/464 kBProgress (2): 203/909 kB | 216/464 kBProgress (2): 203/909 kB | 221/464 kBProgress (2): 203/909 kB | 229/464 kBProgress (2): 207/909 kB | 229/464 kBProgress (2): 211/909 kB | 229/464 kBProgress (2): 215/909 kB | 229/464 kBProgress (2): 219/909 kB | 229/464 kBProgress (2): 224/909 kB | 229/464 kBProgress (2): 240/909 kB | 229/464 kBProgress (2): 240/909 kB | 245/464 kBProgress (2): 240/909 kB | 262/464 kBProgress (2): 256/909 kB | 262/464 kBProgress (2): 256/909 kB | 278/464 kBProgress (2): 273/909 kB | 278/464 kBProgress (2): 274/909 kB | 278/464 kBProgress (2): 274/909 kB | 295/464 kBProgress (2): 291/909 kB | 295/464 kBProgress (2): 291/909 kB | 311/464 kBProgress (2): 307/909 kB | 311/464 kBProgress (2): 307/909 kB | 327/464 kBProgress (2): 324/909 kB | 327/464 kBProgress (2): 324/909 kB | 344/464 kBProgress (2): 324/909 kB | 360/464 kBProgress (2): 340/909 kB | 360/464 kBProgress (2): 340/909 kB | 377/464 kBProgress (2): 356/909 kB | 377/464 kBProgress (2): 356/909 kB | 393/464 kBProgress (2): 356/909 kB | 409/464 kBProgress (2): 373/909 kB | 409/464 kBProgress (2): 373/909 kB | 426/464 kBProgress (2): 389/909 kB | 426/464 kBProgress (2): 389/909 kB | 442/464 kBProgress (2): 406/909 kB | 442/464 kBProgress (2): 406/909 kB | 458/464 kBProgress (2): 406/909 kB | 464 kB    Progress (2): 422/909 kB | 464 kBProgress (2): 438/909 kB | 464 kBProgress (2): 455/909 kB | 464 kBProgress (2): 471/909 kB | 464 kBProgress (2): 487/909 kB | 464 kB                                 Downloaded from central: https://repo.maven.apache.org/maven2/org/springframework/boot/spring-boot-loader-tools/3.5.6/spring-boot-loader-tools-3.5.6.jar (464 kB at 853 kB/s)
+Progress (1): 504/909 kBProgress (1): 520/909 kBProgress (1): 537/909 kBProgress (1): 553/909 kBProgress (1): 569/909 kBProgress (1): 586/909 kBProgress (1): 602/909 kBProgress (1): 618/909 kBProgress (1): 635/909 kBProgress (1): 651/909 kBProgress (1): 668/909 kBProgress (1): 684/909 kBProgress (1): 700/909 kBProgress (1): 717/909 kBProgress (1): 733/909 kBProgress (1): 750/909 kBProgress (1): 766/909 kBProgress (1): 782/909 kBProgress (1): 799/909 kBProgress (1): 815/909 kBProgress (1): 831/909 kBProgress (1): 848/909 kBProgress (1): 864/909 kBProgress (1): 881/909 kBProgress (1): 897/909 kBProgress (1): 909 kB                        Downloaded from central: https://repo.maven.apache.org/maven2/org/apache/httpcomponents/core5/httpcore5/5.3.4/httpcore5-5.3.4.jar (909 kB at 1.2 MB/s)
+[INFO] Attaching agents: []
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.6)
+
+2026-05-09T18:21:50.155+05:30  INFO 10624 --- [ai-startup-arena] [           main] c.g.arena.AiStartupArenaApplication      : Starting AiStartupArenaApplication using Java 21.0.10 with PID 10624 (C:\Users\ASUS\OneDrive\Desktop\full stack\ai-startup-arena\target\classes started by ASUS in C:\Users\ASUS\OneDrive\Desktop\full stack\ai-startup-arena)
+2026-05-09T18:21:50.164+05:30  INFO 10624 --- [ai-startup-arena] [           main] c.g.arena.AiStartupArenaApplication      : No active profile set, falling back to 1 default profile: "default"
+2026-05-09T18:21:52.080+05:30  INFO 10624 --- [ai-startup-arena] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-09T18:21:52.086+05:30  INFO 10624 --- [ai-startup-arena] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-05-09T18:21:52.533+05:30  INFO 10624 --- [ai-startup-arena] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 428 ms. Found 5 JPA repository interfaces.
+2026-05-09T18:21:52.576+05:30  INFO 10624 --- [ai-startup-arena] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Multiple Spring Data modules found, entering strict repository configuration mode
+2026-05-09T18:21:52.580+05:30  INFO 10624 --- [ai-startup-arena] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data Redis repositories in DEFAULT mode.
+2026-05-09T18:21:52.625+05:30  INFO 10624 --- [ai-startup-arena] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.grid07.arena.repo.BotRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-05-09T18:21:52.627+05:30  INFO 10624 --- [ai-startup-arena] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.grid07.arena.repo.CommentRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-05-09T18:21:52.630+05:30  INFO 10624 --- [ai-startup-arena] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.grid07.arena.repo.PostLikeRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-05-09T18:21:52.631+05:30  INFO 10624 --- [ai-startup-arena] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.grid07.arena.repo.PostRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-05-09T18:21:52.633+05:30  INFO 10624 --- [ai-startup-arena] [           main] .RepositoryConfigurationExtensionSupport : Spring Data Redis - Could not safely identify store assignment for repository candidate interface com.grid07.arena.repo.UserRepository; If you want this repository to be a Redis repository, consider annotating your entities with one of these annotations: org.springframework.data.redis.core.RedisHash (preferred), or consider extending one of the following types with your repository: org.springframework.data.keyvalue.repository.KeyValueRepository
+2026-05-09T18:21:52.634+05:30  INFO 10624 --- [ai-startup-arena] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 31 ms. Found 0 Redis repository interfaces.
+2026-05-09T18:21:54.022+05:30  INFO 10624 --- [ai-startup-arena] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+2026-05-09T18:21:54.057+05:30  INFO 10624 --- [ai-startup-arena] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-05-09T18:21:54.059+05:30  INFO 10624 --- [ai-startup-arena] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.46]
+2026-05-09T18:21:54.215+05:30  INFO 10624 --- [ai-startup-arena] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-05-09T18:21:54.221+05:30  INFO 10624 --- [ai-startup-arena] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 3904 ms
+2026-05-09T18:21:54.560+05:30  INFO 10624 --- [ai-startup-arena] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-05-09T18:21:54.679+05:30  INFO 10624 --- [ai-startup-arena] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.29.Final
+2026-05-09T18:21:54.764+05:30  INFO 10624 --- [ai-startup-arena] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-05-09T18:21:55.391+05:30  INFO 10624 --- [ai-startup-arena] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-05-09T18:21:55.497+05:30  INFO 10624 --- [ai-startup-arena] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-05-09T18:21:55.854+05:30  INFO 10624 --- [ai-startup-arena] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection org.postgresql.jdbc.PgConnection@28fa541
+2026-05-09T18:21:55.858+05:30  INFO 10624 --- [ai-startup-arena] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-05-09T18:21:56.017+05:30  INFO 10624 --- [ai-startup-arena] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 16.13
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-05-09T18:21:58.112+05:30  INFO 10624 --- [ai-startup-arena] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-05-09T18:21:58.368+05:30  WARN 10624 --- [ai-startup-arena] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-05-09T18:21:58.369+05:30  WARN 10624 --- [ai-startup-arena] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "uk5mfn9h4m4473sjupug4s4pv17" of relation "bots" does not exist, skipping
+2026-05-09T18:21:58.389+05:30  WARN 10624 --- [ai-startup-arena] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-05-09T18:21:58.390+05:30  WARN 10624 --- [ai-startup-arena] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "uk5l2rj28vw5oj6f7ox746grokg" of relation "post_likes" does not exist, skipping
+2026-05-09T18:21:58.409+05:30  WARN 10624 --- [ai-startup-arena] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Warning Code: 0, SQLState: 00000
+2026-05-09T18:21:58.410+05:30  WARN 10624 --- [ai-startup-arena] [           main] o.h.engine.jdbc.spi.SqlExceptionHelper   : constraint "ukr43af9ap4edm43mmtq01oddj6" of relation "users" does not exist, skipping
+2026-05-09T18:21:58.468+05:30  INFO 10624 --- [ai-startup-arena] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-05-09T18:22:01.631+05:30  INFO 10624 --- [ai-startup-arena] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+2026-05-09T18:22:01.660+05:30  INFO 10624 --- [ai-startup-arena] [           main] c.g.arena.AiStartupArenaApplication      : Started AiStartupArenaApplication in 12.802 seconds (process running for 13.57)
+2026-05-09T18:22:17.431+05:30  INFO 10624 --- [ai-startup-arena] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-05-09T18:22:17.435+05:30  INFO 10624 --- [ai-startup-arena] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-05-09T18:22:17.439+05:30  INFO 10624 --- [ai-startup-arena] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 3 ms
+2026-05-09T18:26:42.478+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-8] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:26:42.494+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-8] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Mira) already exists.
+2026-05-09T18:26:42.574+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:26:42.580+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Rohan) already exists.
+2026-05-09T18:26:42.626+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-6] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:26:42.627+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-6] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Google DeepMind Scout) already exists.
+2026-05-09T18:26:42.680+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-7] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:26:42.681+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-7] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Netflix Growth Strategist) already exists.
+2026-05-09T18:26:42.734+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:26:42.735+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(YC AI Founder) already exists.
+2026-05-09T18:30:07.509+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-5] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:30:07.509+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:30:07.512+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-5] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Mira) already exists.
+2026-05-09T18:30:07.513+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Mira) already exists.
+2026-05-09T18:30:07.651+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-6] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:30:07.651+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-9] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:30:07.655+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-6] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Rohan) already exists.
+2026-05-09T18:30:07.655+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-9] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Rohan) already exists.
+2026-05-09T18:30:07.694+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-7] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:30:07.694+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:30:07.696+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-7] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Google DeepMind Scout) already exists.
+2026-05-09T18:30:07.699+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Google DeepMind Scout) already exists.
+2026-05-09T18:30:07.729+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-4] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:30:07.730+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-4] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Netflix Growth Strategist) already exists.
+2026-05-09T18:30:07.733+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:30:07.734+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Netflix Growth Strategist) already exists.
+2026-05-09T18:30:07.755+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-5] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:30:07.757+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-5] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(YC AI Founder) already exists.
+2026-05-09T18:30:07.760+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:30:07.761+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(YC AI Founder) already exists.
+2026-05-09T18:30:42.056+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-4] .m.m.a.ExceptionHandlerExceptionResolver : Failure in @ExceptionHandler com.grid07.arena.api.ApiExceptionHandler#fallback(Exception)
+
+org.springframework.http.converter.HttpMessageNotWritableException: No converter for [class com.grid07.arena.api.ApiExceptionHandler$ApiError] with preset Content-Type 'text/event-stream'
+	at org.springframework.web.servlet.mvc.method.annotation.AbstractMessageConverterMethodProcessor.writeWithMessageConverters(AbstractMessageConverterMethodProcessor.java:365) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.HttpEntityMethodProcessor.handleReturnValue(HttpEntityMethodProcessor.java:263) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.method.support.HandlerMethodReturnValueHandlerComposite.handleReturnValue(HandlerMethodReturnValueHandlerComposite.java:78) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:136) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ExceptionHandlerExceptionResolver.doResolveHandlerMethodException(ExceptionHandlerExceptionResolver.java:471) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.handler.AbstractHandlerMethodExceptionResolver.doResolveException(AbstractHandlerMethodExceptionResolver.java:73) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.handler.AbstractHandlerExceptionResolver.resolveException(AbstractHandlerExceptionResolver.java:182) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.handler.HandlerExceptionResolverComposite.resolveException(HandlerExceptionResolverComposite.java:80) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.processHandlerException(DispatcherServlet.java:1360) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.processDispatchResult(DispatcherServlet.java:1161) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1106) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.FrameworkServlet.doGet(FrameworkServlet.java:903) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:564) ~[tomcat-embed-core-10.1.46.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.46.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:101) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationDispatcher.invoke(ApplicationDispatcher.java:612) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationDispatcher.doDispatch(ApplicationDispatcher.java:540) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationDispatcher.dispatch(ApplicationDispatcher.java:511) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.AsyncContextImpl$AsyncRunnable.run(AsyncContextImpl.java:599) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.AsyncContextImpl.doInternalDispatch(AsyncContextImpl.java:342) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:165) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.connector.CoyoteAdapter.asyncDispatch(CoyoteAdapter.java:239) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.AbstractProcessor.dispatch(AbstractProcessor.java:243) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:57) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1776) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:975) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:493) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-05-09T18:30:42.069+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-4] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] threw exception
+
+java.io.IOException: An established connection was aborted by the software in your host machine
+	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:54) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:102) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:58) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:542) ~[na:na]
+	at org.apache.tomcat.util.net.NioChannel.write(NioChannel.java:125) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper.doWrite(NioEndpoint.java:1415) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.SocketWrapperBase.doWrite(SocketWrapperBase.java:732) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flushBlocking(SocketWrapperBase.java:698) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flush(SocketWrapperBase.java:683) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.http11.Http11OutputBuffer$SocketOutputBuffer.flush(Http11OutputBuffer.java:574) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.http11.filters.ChunkedOutputFilter.flush(ChunkedOutputFilter.java:156) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.http11.Http11OutputBuffer.flush(Http11OutputBuffer.java:216) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.http11.Http11Processor.flush(Http11Processor.java:1273) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.AbstractProcessor.action(AbstractProcessor.java:408) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.Response.action(Response.java:208) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:300) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.connector.OutputBuffer.flush(OutputBuffer.java:266) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.connector.CoyoteOutputStream.flush(CoyoteOutputStream.java:133) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleServletOutputStream.flush(StandardServletAsyncWebRequest.java:415) ~[spring-web-6.2.11.jar:6.2.11]
+	at java.base/java.io.FilterOutputStream.flush(FilterOutputStream.java:155) ~[na:na]
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.flush(UTF8JsonGenerator.java:1205) ~[jackson-core-2.19.2.jar:2.19.2]
+	at com.fasterxml.jackson.databind.ObjectWriter.writeValue(ObjectWriter.java:1063) ~[jackson-databind-2.19.2.jar:2.19.2]
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.writeInternal(AbstractJackson2HttpMessageConverter.java:485) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.http.converter.AbstractGenericHttpMessageConverter.writeInternal(AbstractGenericHttpMessageConverter.java:135) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.http.converter.AbstractHttpMessageConverter.write(AbstractHttpMessageConverter.java:235) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitterReturnValueHandler$DefaultSseEmitterHandler.sendInternal(ResponseBodyEmitterReturnValueHandler.java:315) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitterReturnValueHandler$DefaultSseEmitterHandler.send(ResponseBodyEmitterReturnValueHandler.java:302) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.sendInternal(ResponseBodyEmitter.java:255) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.send(ResponseBodyEmitter.java:242) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.SseEmitter.send(SseEmitter.java:128) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at com.grid07.arena.service.EventService.sendTo(EventService.java:33) ~[classes/:na]
+	at com.grid07.arena.service.EventService.publish(EventService.java:27) ~[classes/:na]
+	at com.grid07.arena.service.ArenaService.createPost(ArenaService.java:81) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360) ~[spring-aop-6.2.11.jar:6.2.11]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.2.11.jar:6.2.11]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.2.11.jar:6.2.11]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380) ~[spring-tx-6.2.11.jar:6.2.11]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.2.11.jar:6.2.11]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.11.jar:6.2.11]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728) ~[spring-aop-6.2.11.jar:6.2.11]
+	at com.grid07.arena.service.ArenaService$$SpringCGLIB$$0.createPost(<generated>) ~[classes/:na]
+	at com.grid07.arena.api.ArenaController.createPost(ArenaController.java:70) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.46.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.46.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1776) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:975) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:493) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+2026-05-09T18:30:42.077+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-4] o.a.c.c.C.[.[.[/].[dispatcherServlet]    : Servlet.service() for servlet [dispatcherServlet] in context with path [] threw exception
+
+java.io.IOException: An established connection was aborted by the software in your host machine
+	at java.base/sun.nio.ch.SocketDispatcher.write0(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.SocketDispatcher.write(SocketDispatcher.java:54) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.writeFromNativeBuffer(IOUtil.java:137) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:102) ~[na:na]
+	at java.base/sun.nio.ch.IOUtil.write(IOUtil.java:58) ~[na:na]
+	at java.base/sun.nio.ch.SocketChannelImpl.write(SocketChannelImpl.java:542) ~[na:na]
+	at org.apache.tomcat.util.net.NioChannel.write(NioChannel.java:125) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.NioEndpoint$NioSocketWrapper.doWrite(NioEndpoint.java:1415) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.SocketWrapperBase.doWrite(SocketWrapperBase.java:732) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flushBlocking(SocketWrapperBase.java:698) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.SocketWrapperBase.flush(SocketWrapperBase.java:683) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.http11.Http11OutputBuffer$SocketOutputBuffer.flush(Http11OutputBuffer.java:574) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.http11.filters.ChunkedOutputFilter.flush(ChunkedOutputFilter.java:156) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.http11.Http11OutputBuffer.flush(Http11OutputBuffer.java:216) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.http11.Http11Processor.flush(Http11Processor.java:1273) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.AbstractProcessor.action(AbstractProcessor.java:408) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.Response.action(Response.java:208) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.connector.OutputBuffer.doFlush(OutputBuffer.java:300) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.connector.OutputBuffer.flush(OutputBuffer.java:266) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.connector.CoyoteOutputStream.flush(CoyoteOutputStream.java:133) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.context.request.async.StandardServletAsyncWebRequest$LifecycleServletOutputStream.flush(StandardServletAsyncWebRequest.java:415) ~[spring-web-6.2.11.jar:6.2.11]
+	at java.base/java.io.FilterOutputStream.flush(FilterOutputStream.java:155) ~[na:na]
+	at com.fasterxml.jackson.core.json.UTF8JsonGenerator.flush(UTF8JsonGenerator.java:1205) ~[jackson-core-2.19.2.jar:2.19.2]
+	at com.fasterxml.jackson.databind.ObjectWriter.writeValue(ObjectWriter.java:1063) ~[jackson-databind-2.19.2.jar:2.19.2]
+	at org.springframework.http.converter.json.AbstractJackson2HttpMessageConverter.writeInternal(AbstractJackson2HttpMessageConverter.java:485) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.http.converter.AbstractGenericHttpMessageConverter.writeInternal(AbstractGenericHttpMessageConverter.java:135) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.http.converter.AbstractHttpMessageConverter.write(AbstractHttpMessageConverter.java:235) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitterReturnValueHandler$DefaultSseEmitterHandler.sendInternal(ResponseBodyEmitterReturnValueHandler.java:315) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitterReturnValueHandler$DefaultSseEmitterHandler.send(ResponseBodyEmitterReturnValueHandler.java:302) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.sendInternal(ResponseBodyEmitter.java:255) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ResponseBodyEmitter.send(ResponseBodyEmitter.java:242) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.SseEmitter.send(SseEmitter.java:128) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at com.grid07.arena.service.EventService.sendTo(EventService.java:33) ~[classes/:na]
+	at com.grid07.arena.service.EventService.publish(EventService.java:27) ~[classes/:na]
+	at com.grid07.arena.service.ArenaService.createPost(ArenaService.java:81) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.aop.support.AopUtils.invokeJoinpointUsingReflection(AopUtils.java:360) ~[spring-aop-6.2.11.jar:6.2.11]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.invokeJoinpoint(ReflectiveMethodInvocation.java:196) ~[spring-aop-6.2.11.jar:6.2.11]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:163) ~[spring-aop-6.2.11.jar:6.2.11]
+	at org.springframework.transaction.interceptor.TransactionAspectSupport.invokeWithinTransaction(TransactionAspectSupport.java:380) ~[spring-tx-6.2.11.jar:6.2.11]
+	at org.springframework.transaction.interceptor.TransactionInterceptor.invoke(TransactionInterceptor.java:119) ~[spring-tx-6.2.11.jar:6.2.11]
+	at org.springframework.aop.framework.ReflectiveMethodInvocation.proceed(ReflectiveMethodInvocation.java:184) ~[spring-aop-6.2.11.jar:6.2.11]
+	at org.springframework.aop.framework.CglibAopProxy$DynamicAdvisedInterceptor.intercept(CglibAopProxy.java:728) ~[spring-aop-6.2.11.jar:6.2.11]
+	at com.grid07.arena.service.ArenaService$$SpringCGLIB$$0.createPost(<generated>) ~[classes/:na]
+	at com.grid07.arena.api.ArenaController.createPost(ArenaController.java:70) ~[classes/:na]
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580) ~[na:na]
+	at org.springframework.web.method.support.InvocableHandlerMethod.doInvoke(InvocableHandlerMethod.java:258) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.method.support.InvocableHandlerMethod.invokeForRequest(InvocableHandlerMethod.java:191) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.ServletInvocableHandlerMethod.invokeAndHandle(ServletInvocableHandlerMethod.java:118) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.invokeHandlerMethod(RequestMappingHandlerAdapter.java:991) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.annotation.RequestMappingHandlerAdapter.handleInternal(RequestMappingHandlerAdapter.java:896) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.mvc.method.AbstractHandlerMethodAdapter.handle(AbstractHandlerMethodAdapter.java:87) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.doDispatch(DispatcherServlet.java:1089) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.DispatcherServlet.doService(DispatcherServlet.java:979) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.FrameworkServlet.processRequest(FrameworkServlet.java:1014) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at org.springframework.web.servlet.FrameworkServlet.doPost(FrameworkServlet.java:914) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:590) ~[tomcat-embed-core-10.1.46.jar:6.0]
+	at org.springframework.web.servlet.FrameworkServlet.service(FrameworkServlet.java:885) ~[spring-webmvc-6.2.11.jar:6.2.11]
+	at jakarta.servlet.http.HttpServlet.service(HttpServlet.java:658) ~[tomcat-embed-core-10.1.46.jar:6.0]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:195) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.websocket.server.WsFilter.doFilter(WsFilter.java:51) ~[tomcat-embed-websocket-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.filter.RequestContextFilter.doFilterInternal(RequestContextFilter.java:100) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.filter.FormContentFilter.doFilterInternal(FormContentFilter.java:93) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.springframework.web.filter.CharacterEncodingFilter.doFilterInternal(CharacterEncodingFilter.java:201) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.springframework.web.filter.OncePerRequestFilter.doFilter(OncePerRequestFilter.java:116) ~[spring-web-6.2.11.jar:6.2.11]
+	at org.apache.catalina.core.ApplicationFilterChain.internalDoFilter(ApplicationFilterChain.java:164) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.ApplicationFilterChain.doFilter(ApplicationFilterChain.java:140) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardWrapperValve.invoke(StandardWrapperValve.java:167) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardContextValve.invoke(StandardContextValve.java:90) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.authenticator.AuthenticatorBase.invoke(AuthenticatorBase.java:483) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardHostValve.invoke(StandardHostValve.java:116) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.valves.ErrorReportValve.invoke(ErrorReportValve.java:93) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.core.StandardEngineValve.invoke(StandardEngineValve.java:74) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.catalina.connector.CoyoteAdapter.service(CoyoteAdapter.java:344) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.http11.Http11Processor.service(Http11Processor.java:398) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.AbstractProcessorLight.process(AbstractProcessorLight.java:63) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.coyote.AbstractProtocol$ConnectionHandler.process(AbstractProtocol.java:903) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.NioEndpoint$SocketProcessor.doRun(NioEndpoint.java:1776) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.net.SocketProcessorBase.run(SocketProcessorBase.java:52) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:975) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.threads.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:493) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at org.apache.tomcat.util.threads.TaskThread$WrappingRunnable.run(TaskThread.java:63) ~[tomcat-embed-core-10.1.46.jar:10.1.46]
+	at java.base/java.lang.Thread.run(Thread.java:1583) ~[na:na]
+
+[Signal Digest] Push Notification Sent to User 1: Google DeepMind Scout replied to your pitch
+2026-05-09T18:38:43.104+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-5] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:38:43.108+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-5] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Mira) already exists.
+2026-05-09T18:38:43.108+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:38:43.110+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Mira) already exists.
+2026-05-09T18:38:43.303+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-6] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:38:43.305+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-9] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:38:43.305+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-6] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Rohan) already exists.
+2026-05-09T18:38:43.307+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-9] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Rohan) already exists.
+2026-05-09T18:38:43.345+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-8] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:38:43.354+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-8] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Google DeepMind Scout) already exists.
+2026-05-09T18:38:43.359+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-4] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:38:43.360+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-4] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Google DeepMind Scout) already exists.
+2026-05-09T18:38:43.395+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-7] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:38:43.397+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-7] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Netflix Growth Strategist) already exists.
+2026-05-09T18:38:43.399+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:38:43.402+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Netflix Growth Strategist) already exists.
+2026-05-09T18:38:43.420+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-5] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:38:43.422+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-5] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(YC AI Founder) already exists.
+2026-05-09T18:38:43.427+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:38:43.428+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(YC AI Founder) already exists.
+2026-05-09T18:42:05.562+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-8] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:42:05.575+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-8] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Mira) already exists.
+2026-05-09T18:42:05.578+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:42:05.579+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Mira) already exists.
+2026-05-09T18:42:05.782+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-5] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:42:05.782+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:42:05.783+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-2] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Rohan) already exists.
+2026-05-09T18:42:05.783+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-5] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "ukr43af9ap4edm43mmtq01oddj6"
+  Detail: Key (username)=(Rohan) already exists.
+2026-05-09T18:42:05.822+05:30  WARN 10624 --- [ai-startup-arena] [io-8080-exec-10] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:42:05.824+05:30 ERROR 10624 --- [ai-startup-arena] [io-8080-exec-10] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Google DeepMind Scout) already exists.
+2026-05-09T18:42:05.834+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:42:05.834+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-1] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Google DeepMind Scout) already exists.
+2026-05-09T18:42:05.857+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-4] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:42:05.858+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-4] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Netflix Growth Strategist) already exists.
+2026-05-09T18:42:05.864+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-7] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:42:05.865+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-7] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(Netflix Growth Strategist) already exists.
+2026-05-09T18:42:05.893+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:42:05.895+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-3] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(YC AI Founder) already exists.
+2026-05-09T18:42:05.907+05:30  WARN 10624 --- [ai-startup-arena] [nio-8080-exec-8] o.h.engine.jdbc.spi.SqlExceptionHelper   : SQL Error: 0, SQLState: 23505
+2026-05-09T18:42:05.908+05:30 ERROR 10624 --- [ai-startup-arena] [nio-8080-exec-8] o.h.engine.jdbc.spi.SqlExceptionHelper   : ERROR: duplicate key value violates unique constraint "uk5mfn9h4m4473sjupug4s4pv17"
+  Detail: Key (name)=(YC AI Founder) already exists.
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  22:47 min
+[INFO] Finished at: 2026-05-09T18:44:26+05:30
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal org.springframework.boot:spring-boot-maven-plugin:3.5.6:run (default-cli) on project ai-startup-arena: Process terminated with exit code: -1 -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/MojoExecutionException
